@@ -1,7 +1,7 @@
 # Suppress Codes, Not Patients
 
 Code and aggregate results for the paper *"Suppress Codes, Not Patients: What k^m-Anonymity Costs on
-Complete Diagnosis Histories"* by Pavlo Zamroz, Sandrine Vaton and Kassem Kallas.
+Complete Diagnosis Histories"* by Pavlo Zamroz, Kateryna Oleksyak, Sandrine Vaton and Kassem Kallas.
 
 The paper asks what k^m-anonymity costs when the released record is the complete diagnosis history
 of a patient, on MIMIC-IV and eICU-CRD. This repository holds the `kmrel` package, the scripts that
